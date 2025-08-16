@@ -1,0 +1,20 @@
+# .dockerignore
+
+# Ignorar o ambiente virtual do Poetry
+.venv/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos do Git
+.git/
+.gitignore
+
+# O mais importante: nosso arquivo de segredos!
+.env
+
+# Arquivos temporários de editores
+*.swp
