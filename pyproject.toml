@@ -8,11 +8,17 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "psycopg[binary] (>=3.2.9,<4.0.0)",
+    "pillow (>=11.3.0,<12.0.0)",
+    "sqlmodel (>=0.0.24,<0.0.25)"
 ]
 
 [tool.poetry]
 packages = [{include = "seliga_investimentos", from = "src"}]
 
+
+[tool.poetry.group.dev.dependencies]
+python-dotenv = "^1.1.1"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
